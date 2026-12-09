@@ -10,7 +10,19 @@ Mes fiches de révision de physique de première année de prépa (ISEN Toulon),
 |---|---|---|
 | Mécanique | Cinématique, dynamique, approche énergétique : cours, formulaire, fiches, table énoncé → méthode, exercices corrigés, QCM et labo | [Ouvrir](https://alexislechauve.github.io/Physique/mecanique/) |
 
-Chaque cours est une seule page HTML autonome (`mecanique/index.html`) : on peut aussi la télécharger et l'ouvrir directement dans un navigateur.
+## Organisation du code
+
+Chaque cours a son dossier, publié avec GitHub Pages :
+
+```
+mecanique/
+├── index.html   contenu du cours (HTML), formules en LaTeX entre \( ... \) et \[ ... \]
+├── style.css    apparence du site
+├── qcm.js       questions du QCM (une par ligne)
+└── script.js    interactivité : navigation, parcours, QCM, labo
+```
+
+Les formules sont affichées dans le navigateur par [KaTeX](https://katex.org), chargé depuis un CDN. Pour tester en local, ouvrir `mecanique/index.html` dans un navigateur (une connexion Internet est nécessaire pour les formules).
 
 ## Sources et droits
 
